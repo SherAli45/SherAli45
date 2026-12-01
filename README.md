@@ -1,126 +1,196 @@
+
 <div align="center">
 
-  <!-- 3D ALL-IN-ONE HERO BANNER -->
-  <a href="https://www.linkedin.com/in/sher-ali-b07457347" target="_blank">
-    <img src="./banner.jpg" alt="Sher Ali - Software QA Engineer" width="100%" style="border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,0.12);" />
-  </a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0891B2,50:312E81,100:020617&text=BUG%20HUNTER%20IN%20ACTION&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Quality%20Assurance&descSize=19&descAlignY=58&animation=fadeIn"/>
 
-  <br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Manual+%26+Functional+Testing;API+%26+Database+Testing;Automation+Testing+with+Python+%26+JavaScript;Finding+Bugs%2C+Improving+Quality"/>
 
-  <!-- Dynamic Typing Title -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=0284C7&center=true&vCenter=true&width=750&lines=Software+Quality+Assurance+Engineer;Test+Automation+with+Playwright+%26+JS;REST+API+Testing+with+Postman;Zero+Defect+Delivery+%E2%80%A2+User-First+Quality" alt="Typing SVG" />
-  </a>
+<br/>
 
-  <br/>
+<a href="https://github.com/SherAli45">
+<img src="https://img.shields.io/badge/GitHub-SherAli45-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/sher-ali-b07457347">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:s38454672@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-  <!-- Quick Contact Badges -->
-  <p align="center">
-    <a href="https://www.linkedin.com/in/sher-ali-b07457347" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    &nbsp;
-    <a href="mailto:s38454672@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Direct_Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/SherAli45">
-      <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/🎓_University-Ghazi_University-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/📚_Semester-5th-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/💻_Focus-Quality_Assurance-16A34A?style=flat-square"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=SherAli45&label=PROFILE+VISITORS&color=0891B2&style=for-the-badge"/>
 
 </div>
 
+<br/>
+
+## 👋 About Me
+
+Hi! I'm **Sher Ali**, a 5th-semester student at **Ghazi University**, passionate about Software Quality Assurance and Software Testing.
+
+I focus on finding bugs, testing software functionality, validating APIs, and ensuring database accuracy. I am continuously improving my testing and automation skills.
+
+```python
+class SherAli:
+    role = "Aspiring QA Engineer"
+    university = "Ghazi University"
+    semester = "5th Semester"
+
+    languages = ["Python", "JavaScript"]
+
+    focus = [
+        "Manual Testing",
+        "Automation Testing",
+        "API Testing",
+        "Database Testing"
+    ]
+
+    status = "Open To Work"
+```
+
+## 🧪 Testing Skills
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Manual_Testing-0F766E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Functional_Testing-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Regression_Testing-7C3AED?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Performance_Testing-D97706?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Automation_Testing-059669?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Database_Testing-0891B2?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/API_Testing-FF6C37?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Bug_Reporting-DC2626?style=for-the-badge"/>
+
+</div>
+
+## 🛠️ Tech Stack
+
+**Core Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=python,js"/>
+
+**Web Technologies**
+
+<img src="https://skillicons.dev/icons?i=html,css"/>
+
+**Database**
+
+<img src="https://skillicons.dev/icons?i=postgres"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
+
+**API & Automation Testing**
+
+<img src="https://skillicons.dev/icons?i=postman"/>
+
+<img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white"/>
+
+**Tools & Project Management**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+
 ---
 
-### 🎯 Core Mission & QA Goals
+## 🔭 Currently Working On
 
-<table width="100%">
-  <tr>
-    <td width="33%" align="center">
-      <h3>🛡️ Zero Defect Leakage</h3>
-      <p>Catching critical regressions & edge-case bugs early in the STLC before software reaches end users.</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>⚡ Rapid Automation</h3>
-      <p>Building maintainable E2E Playwright test suites integrated into CI/CD for lightning-fast feedback.</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🔍 Data & API Reliability</h3>
-      <p>Ensuring 100% backend accuracy through rigorous Postman API validation and complex SQL audits.</p>
-    </td>
-  </tr>
+<div align="center">
+
+| Current Focus | Progress Area |
+|:---|:---|
+| 🧪 Manual QA | Test Cases & Bug Reporting |
+| ⚡ Automation | Cypress & JavaScript |
+| 🔌 API Testing | Postman & REST APIs |
+| 🗄️ Database QA | PostgreSQL & SQL Validation |
+| 📈 GitHub | Projects & Open Source Contributions |
+
+</div>
+
+## 🚀 Featured QA Projects
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 ECommerce Web QA Testing
+
+<img src="https://img.shields.io/badge/WEB_QA_TESTING-0891B2?style=flat-square"/>
+
+A quality assurance testing portfolio focused on e-commerce web application testing.
+
+<br/>
+
+<a href="https://github.com/SherAli45/ECommerce-Web-QA-Testing-Portfolio"><b>View Project →</b></a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🗄️ FinPay Database QA
+
+<img src="https://img.shields.io/badge/DATABASE_QA-7C3AED?style=flat-square"/>
+
+A database QA verification project focused on validating database accuracy and data integrity.
+
+<br/>
+
+<a href="https://github.com/SherAli45/FinPay-Database-QA-Verification-Suite"><b>View Project →</b></a>
+
+</td>
+</tr>
 </table>
 
----
-
-### 🛠️ Skills & Tech Stack
-
-<div align="center">
-
-  <!-- Manual & Automation -->
-  <img src="https://img.shields.io/badge/Manual_Testing-0F766E?style=for-the-badge&logo=checkmarx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <br/>
-
-  <!-- API & Database -->
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <br/>
-
-  <!-- Management & Tools -->
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-
 </div>
 
-<p align="center" style="margin-top: 16px;">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postman,postgres,mysql,js,python,git,github,githubactions,vscode" alt="Tools" />
-  </a>
-</p>
-
 ---
 
-### 📂 Featured QA Repositories
-
-| 🚀 Repository | 🎯 Purpose & Scope | 🛠️ Tech Stack |
-| :--- | :--- | :--- |
-| ⚡ **[Playwright-E2E-Automation](https://github.com/SherAli45)** | Automated test framework for web apps (POM architecture). | Playwright • JavaScript • CI/CD |
-| 🔌 **[Postman-API-Testing-Suite](https://github.com/SherAli45)** | REST API test collection with Newman runner & token auth. | Postman • REST • JSON |
-| 📋 **[Manual-QA-Portfolio](https://github.com/SherAli45)** | Production Test Plans, detailed Test Cases & Bug Reports. | TestRail • Jira • Excel |
-| 🗄️ **[SQL-Database-Verification](https://github.com/SherAli45)** | Data integrity test scripts, joins & CRUD validations. | SQL • PostgreSQL |
-
----
-
-### 📊 GitHub Activity
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SherAli45&theme=tokyonight&hide_border=true" alt="Sher Ali Streak" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=SherAli45&show_icons=true&theme=tokyonight&hide_border=true" alt="Sher Ali Stats" height="150"/>
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=SherAli45&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SherAli45&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+### 🔥 GitHub Streak
+
+<img width="90%" src="https://streak-stats.demolab.com?user=SherAli45&theme=tokyonight&hide_border=true"/>
+
 </div>
 
 ---
 
 <div align="center">
-  <h3>🤝 Let's Connect & Build Bug-Free Software</h3>
-  <p>Open for <b>Software QA Engineer</b>, <b>Automation Tester</b>, and <b>SDET</b> roles.</p>
-  
-  <a href="https://www.linkedin.com/in/sher-ali-b07457347" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-sher--ali--b07457347-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:s38454672@gmail.com">
-    <img src="https://img.shields.io/badge/Email-s38454672%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/SherAli45">
-    <img src="https://img.shields.io/badge/GitHub-@SherAli45-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+
+## 🤝 Let's Connect
+
+**Learning, Testing & Building Better Software.**
+
+<a href="https://github.com/SherAli45">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/sher-ali-b07457347">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:s38454672@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0891B2,50:312E81,100:020617"/>
+
 </div>
