@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0891B2,50:312E81,100:020617&text=BUG%20HUNTER%20IN%20ACTION&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Quality%20Assurance&descSize=19&descAlignY=58&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0891B2,50:312E81,100:020617&text=BUG%20HUNTER%20IN%20ACTION&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=QA%20→%20AI%20Security%20Engineer&descSize=19&descAlignY=58&animation=fadeIn"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Manual+%26+Functional+Testing;API+%26+Database+Testing;Automation+Testing+with+Python+%26+JavaScript;Finding+Bugs%2C+Improving+Quality"/>
 
