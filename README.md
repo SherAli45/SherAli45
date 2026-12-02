@@ -39,7 +39,7 @@ I focus on finding bugs, testing software functionality, validating APIs, and en
 
 ```python
 class SherAli:
-    role = "Aspiring QA Engineer"
+    role = "Aspiring AI Security Engineer"
     university = "Ghazi University"
     semester = "5th Semester"
 
